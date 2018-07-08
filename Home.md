@@ -1,0 +1,14 @@
+
+Make it ridiculously easy to post any web page to Workplace!
+
+I created the Workplace bookmarlet to enable easy one button publishing of any web page from a web browser to Workplace. This will allow greater levels or participation and adoption by making it ridiculously easy to post new and engaging content to Workplace.
+
+Create a new bookmark and copy the javascript below to the bookmark URL.
+
+`javascript:(function(){url='https://work.facebook.com/sharer.php?display=popup&u='+window.location.href;options='toolbar=0,status=0,resizable=1,width=626,height=436';window.open(url,'sharer',options);})();`
+
+Link to Workplace Bookmarklert code
+
+Lyle Edwards
+
+Dec 02, 2017
